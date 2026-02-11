@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #0b3d2e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f4c430;
+}
+
+/* Home */
+.home {
+    height: 100vh;
+    background: url("home.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.home-content {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #f4c430;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+.section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #0b3d2e;
+}
+
+/* Product */
+.product-box {
+    max-width: 400px;
+    margin: auto;
+}
+
+.product-box form input,
+.product-box form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.product-box button {
+    width: 100%;
+    padding: 10px;
+    background: #0b3d2e;
+    color: #fff;
+    border: none;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+
+.img-box {
+    height: 150px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contact */
+.contact p {
+    margin: 10px 0;
+}
+
+.socials a {
+    margin: 10px;
+    font-size: 22px;
+    color: #0b3d2e;
+}
+
+/* Footer */
+footer {
+    background: #0b3d2e;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WhatsApp Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: #fff;
+    font-size: 28px;
+    padding: 12px 15px;
+    border-radius: 50%;
+    z-index: 1000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
